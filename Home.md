@@ -1,0 +1,2 @@
+Welcome to the QRNAS wiki!
+**QRNAS** (stands for _**Q**_uick _**R**_efinement of _**N**_ucleic _**A**_cid _**S**_tructures) is an extension of the AMBER simulation method with additional terms associated with explicit hydrogen bonds, co-planarity base pairs, backbone regularization, and custom restraints. QRNAS is capable of handling RNA, DNA, chimeras, and hybrids thereof, and enables modeling of nucleic acids containing modified residues.
